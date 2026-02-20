@@ -1,0 +1,190 @@
+/* Modern Green Theme for RSIG */
+
+:root {
+  --primary-green: #28a745;
+  --primary-green-hover: #218838;
+  --secondary-green: #34ce57;
+  --light-green-bg: #e8f5e9;
+  --dark-green-text: #1b5e20;
+  --font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --border-radius-base: 8px;
+  --box-shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  font-family: var(--font-family-base) !important;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* --- Sidebar Modernization --- */
+.main-sidebar {
+  background-color: #0f172a;
+  /* Dark sleek blue-black */
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brand-link {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link {
+  color: #cbd5e1;
+  font-weight: 500;
+  border-radius: var(--border-radius-base);
+  margin: 4px 10px;
+  padding: 10px 16px;
+  transition: all 0.2sease;
+}
+
+.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link.active {
+  background: linear-gradient(135deg, var(--secondary-green), var(--primary-green));
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+  font-weight: 600;
+}
+
+.sidebar-dark-primary .nav-sidebar>.nav-item>.nav-link:hover:not(.active) {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  transform: translateX(3px);
+}
+
+/* Submenu items */
+.nav-treeview .nav-link {
+  font-size: 0.9rem;
+  padding-left: 2rem !important;
+}
+
+.nav-treeview .nav-link.active {
+  background: rgba(40, 167, 69, 0.2) !important;
+  color: var(--secondary-green) !important;
+  box-shadow: none !important;
+}
+
+/* --- Cards Modernization --- */
+.card {
+  border: none;
+  border-radius: var(--border-radius-base);
+  box-shadow: var(--box-shadow-base) !important;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/*.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}*/
+
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid #f1f5f9;
+  padding: 1.25rem 1.5rem;
+  border-top-left-radius: var(--border-radius-base) !important;
+  border-top-right-radius: var(--border-radius-base) !important;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 1.1rem;
+}
+
+/* --- Form Elements --- */
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.15);
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 0.5rem;
+}
+
+.custom-control-input:checked~.custom-control-label::before {
+  border-color: var(--primary-green);
+  background-color: var(--primary-green);
+  box-shadow: 0 0 0 1px #fff, 0 0 0 3px rgba(40, 167, 69, 0.25);
+}
+
+/* --- Buttons --- */
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 0.5rem 1.2rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, var(--secondary-green), var(--primary-green));
+  border: none;
+  /*1px solid var(--primary-green);*/
+}
+
+.btn-primary:hover {
+  background: linear-gradient(180deg, var(--primary-green), var(--primary-green-hover));
+  box-shadow: 0 4px 6px -1px rgba(40, 167, 69, 0.3);
+  transform: translateY(-1px);
+}
+
+/* --- Tables --- */
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  border-bottom: 2px solid #e2e8f0;
+  border-top: none;
+  background-color: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  vertical-align: middle;
+  border-top: 1px solid #f1f5f9;
+  color: #334155;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f8fafc;
+  /* Very light slate */
+}
+
+/* --- Utilities --- */
+.content-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* DataTable Wrapper clean up */
+div.dataTables_wrapper div.dataTables_length select {
+  width: auto;
+  display: inline-block;
+  padding: 0.375rem 1.75rem 0.375rem 0.75rem;
+  /* custom select padding */
+}
+
+div.dataTables_wrapper div.dataTables_filter input {
+  margin-left: 0.5em;
+  display: inline-block;
+  width: auto;
+  border-radius: 20px;
+  /* pill shape search */
+  padding-left: 15px;
+}
